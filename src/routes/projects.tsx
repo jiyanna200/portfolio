@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { ArrowUpRight } from "lucide-react";
 import { PageLayout, PageHeader, PageSection } from "@/components/portfolio/page-layout";
 import { PROJECTS } from "@/lib/portfolio-data";
 
@@ -29,7 +30,20 @@ function ProjectsPage() {
                   <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">{p.tag}</p>
                   <h3 className="font-display text-3xl mt-2">{p.name}</h3>
                 </div>
-                <span className="text-xs text-muted-foreground whitespace-nowrap pt-1">{p.year}</span>
+                <div className="flex items-center gap-3 pt-1">
+                  <span className="text-xs text-muted-foreground whitespace-nowrap">{p.year}</span>
+                  {p.githubUrl && (
+                    <a
+                      href={p.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${p.name} on GitHub`}
+                      className="shrink-0 rounded-full border border-border p-1.5 text-muted-foreground hover:text-primary hover:border-primary transition-colors"
+                    >
+                      <ArrowUpRight className="w-4 h-4" />
+                    </a>
+                  )}
+                </div>
               </div>
               <p className="text-foreground/75 leading-relaxed flex-1">{p.description}</p>
               <div className="flex flex-wrap gap-2 pt-2">

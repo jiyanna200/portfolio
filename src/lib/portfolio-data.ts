@@ -91,7 +91,8 @@ export const PROJECTS = [
     stack: ["React", "Django", "PostgreSQL", "Tailwind", "Auth0"],
     description:
       "Commercial bookkeeping application built with a 3-person engineering team, optimized for NGO financial compliance and audit-ready reporting.",
-  },
+    githubUrl: "https://github.com/DysCreate/z.Bookkeeping",
+    },
   {
     name: "UPI Fraud Detection",
     tag: "Machine Learning",
@@ -99,6 +100,7 @@ export const PROJECTS = [
     stack: ["Python", "Flask", "Scikit-learn", "SQLite"],
     description:
       "Real-time fraud detection web app replacing static rule-based systems. Random Forest ensemble model evaluating inline payment risk with 95.2% accuracy.",
+    githubUrl: "https://github.com/jiyanna200/upi-fraud-detection",
   },
   {
     name: "CredifAI",
@@ -107,6 +109,7 @@ export const PROJECTS = [
     stack: ["React", "Tailwind", "Node.js", "NLP"],
     description:
       "NLP-powered misinformation detection system presented at a national hackathon among 200+ teams. ML classifier flags fake news in real time.",
+    githubUrl: "https://github.com/grazpaulx/CredifAI",
   },
   {
     name: "Trash2Cash",
@@ -115,6 +118,7 @@ export const PROJECTS = [
     stack: ["React", "MongoDB", "AI Classifier"],
     description:
       "AI-based waste classification web app letting users identify categories and earn recycling incentives, modeled on Singapore's urban waste system.",
+    githubUrl: "https://github.com/grazpaulx/Trash2cash"
   },
   {
     name: "Mini Internshala",

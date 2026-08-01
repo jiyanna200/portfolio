@@ -69,7 +69,7 @@ export const EXPERIENCE = [
       "Building foundational knowledge in embedded systems, progressing toward hardware-based IoT projects.",
     ],
   },
-  
+
   {
     role: "AI/ML Intern",
     company: "RISS Technologies",
@@ -92,7 +92,7 @@ export const PROJECTS = [
     description:
       "Commercial bookkeeping application built with a 3-person engineering team, optimized for NGO financial compliance and audit-ready reporting.",
     githubUrl: "https://github.com/DysCreate/z.Bookkeeping",
-    },
+  },
   {
     name: "UPI Fraud Detection",
     tag: "Machine Learning",
@@ -127,6 +127,76 @@ export const PROJECTS = [
     stack: ["HTML", "CSS", "JavaScript"],
     description:
       "Responsive internship portal with dedicated profile and tracking dashboards for students to discover and manage applications.",
+  },
+  {
+    name: "GoLang-Service",
+    tag: "Backend / DevOps",
+    year: "2026 · PM-VIKAS",
+    stack: ["Go", "Docker"],
+    description:
+      "Backend service built in Go, containerized with Docker, as part of the PM-VIKAS IoT coursework.",
+    githubUrl: "https://github.com/jiyanna200/golang_docker_project",
+    pmVikas: true,
+  },
+  {
+    name: "Docker-Services",
+    tag: "DevOps",
+    year: "2026 · PM-VIKAS",
+    stack: ["Docker"],
+    description:
+      "Containerized services and deployment configs developed during the internship.",
+    githubUrl: "https://github.com/jiyanna200/golang_docker_project",
+    pmVikas: true,
+  },
+  {
+    name: "Wokwi",
+    tag: "IoT Simulation",
+    year: "2026 · PM-VIKAS",
+    stack: ["ESP32", "Wokwi"],
+    description:
+      "ESP32 LED blink simulation built in Wokwi for embedded/IoT prototyping.",
+    githubUrl: "https://github.com/jiyanna200/Wokwi-esp32-led-blink",
+    pmVikas: true,
+  },
+  {
+    name: "2 Sensors + 2 Actuators",
+    tag: "IoT / TinkerCad",
+    year: "2026 · PM-VIKAS",
+    stack: ["Arduino", "TinkerCad"],
+    description:
+      "TinkerCad combination circuit using two sensors and two actuators together.",
+    githubUrl: "https://github.com/jiyanna200/tinkercad-2sensor-and-2actuator-combinations",
+    pmVikas: true,
+  },
+  {
+    name: "1 Sensor + 1 Actuator",
+    tag: "IoT / TinkerCad",
+    year: "2026 · PM-VIKAS",
+    stack: ["Arduino", "TinkerCad"],
+    description:
+      "TinkerCad Arduino circuit pairing a single sensor with a single actuator.",
+    githubUrl: "https://github.com/jiyanna200/tinkercad-arduino-projects",
+    pmVikas: true,
+  },
+  {
+    name: "10 Sensors",
+    tag: "IoT / TinkerCad",
+    year: "2026 · PM-VIKAS",
+    stack: ["Arduino", "TinkerCad"],
+    description:
+      "A collection of 10 individual sensor circuits built and simulated in TinkerCad.",
+    githubUrl: "https://github.com/jiyanna200/TinkerCad-Circuit-Projects",
+    pmVikas: true,
+  },
+  {
+    name: "10 Actuators",
+    tag: "IoT / TinkerCad",
+    year: "2026 · PM-VIKAS",
+    stack: ["Arduino", "TinkerCad"],
+    description:
+      "A collection of 10 individual actuator circuits built and simulated in TinkerCad.",
+    githubUrl: "https://github.com/jiyanna200/TinkerCad-Circuit-Projects",
+    pmVikas: true,
   },
 ];
 
@@ -288,4 +358,3 @@ export const CERTIFICATIONS: Certification[] = [
     url: "https://www.coursera.org/account/accomplishments/verify/HIQHR17VERP1"
   }
 ];
-

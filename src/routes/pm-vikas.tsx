@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { format, parseISO } from "date-fns";
-import { Cpu, Wifi, Wrench, GraduationCap, Plus, Pencil, Trash2, ShieldCheck, Lock } from "lucide-react";
+import { ArrowUpRight, Cpu, Wifi, Wrench, GraduationCap, Plus, Pencil, Trash2, ShieldCheck, Lock } from "lucide-react";
 import { PageLayout, PageHeader, PageSection } from "@/components/portfolio/page-layout";
 import { Calendar } from "@/components/ui/calendar";
 import { Button } from "@/components/ui/button";
@@ -13,6 +13,7 @@ import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
 import { useAdmin } from "@/lib/admin-context";
 import { upsertActivity, deleteActivity } from "@/lib/activities.functions";
+import { PROJECTS } from "@/lib/portfolio-data";
 
 export const Route = createFileRoute("/pm-vikas")({
   head: () => ({
@@ -161,8 +162,32 @@ function PmVikasPage() {
           <MiniStat icon={Wrench} label="Format" value="Offline, hands-on labs" />
           <MiniStat icon={GraduationCap} label="Institution" value="IIIT Kottayam" />
         </div>
+        {/* PM-VIKAS Projects */}
+        <div className="mt-10">
+          <div className="flex items-center gap-2 mb-2">
+            <Cpu className="w-4 h-4 text-primary" />
+            <h3 className="font-display text-xl">PM-VIKAS Projects</h3>
+          </div>
+          <p className="text-sm text-muted-foreground mb-4">
+            Repositories and projects completed during the PM-VIKAS internship.
+          </p>
+          <div className="flex flex-wrap gap-3">
+            {PROJECTS.filter((p) => p.pmVikas).map((p) => (
+              <a
+                key={p.name}
+                href={p.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider px-4 py-2 rounded-full border border-primary/30 text-primary hover:bg-primary/10 hover:border-primary transition-colors"
+              >
+                {p.name}
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            ))}
+          </div>
+        </div>
       </PageSection>
-
+      
       {/* Calendar tracker */}
       <PageSection>
         <div className="flex items-end justify-between mb-6 flex-wrap gap-3">

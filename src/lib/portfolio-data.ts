@@ -198,6 +198,17 @@ export const PROJECTS = [
     githubUrl: "https://github.com/jiyanna200/TinkerCad-Circuit-Projects",
     pmVikas: true,
   },
+
+  {
+    name: "Mini Project",
+    tag: "IoT / TinkerCad",
+    year: "2026 · PM-VIKAS",
+    stack: ["Arduino", "TinkerCad"],
+    description:
+      "A TinkerCad mini project combining sensors and actuators built during the PM-VIKAS internship.",
+    githubUrl: "https://github.com/jiyanna200/tinkercad_miniproject",
+    pmVikas: true,
+  },
 ];
 
 export const SKILLS = [

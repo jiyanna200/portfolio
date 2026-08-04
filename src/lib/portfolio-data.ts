@@ -129,86 +129,85 @@ export const PROJECTS = [
       "Responsive internship portal with dedicated profile and tracking dashboards for students to discover and manage applications.",
   },
   {
-    name: "GoLang-Service",
-    tag: "Backend / DevOps",
-    year: "2026 · PM-VIKAS",
-    stack: ["Go", "Docker"],
-    description:
-      "Backend service built in Go, containerized with Docker, as part of the PM-VIKAS IoT coursework.",
-    githubUrl: "https://github.com/jiyanna200/golang_docker_project",
-    pmVikas: true,
-  },
-  {
-    name: "Docker-Services",
-    tag: "DevOps",
-    year: "2026 · PM-VIKAS",
-    stack: ["Docker"],
-    description:
-      "Containerized services and deployment configs developed during the internship.",
-    githubUrl: "https://github.com/jiyanna200/golang_docker_project",
-    pmVikas: true,
-  },
-  {
-    name: "Wokwi",
-    tag: "IoT Simulation",
-    year: "2026 · PM-VIKAS",
-    stack: ["ESP32", "Wokwi"],
-    description:
-      "ESP32 LED blink simulation built in Wokwi for embedded/IoT prototyping.",
-    githubUrl: "https://github.com/jiyanna200/Wokwi-esp32-led-blink",
-    pmVikas: true,
-  },
-  {
-    name: "2 Sensors + 2 Actuators",
-    tag: "IoT / TinkerCad",
-    year: "2026 · PM-VIKAS",
-    stack: ["Arduino", "TinkerCad"],
-    description:
-      "TinkerCad combination circuit using two sensors and two actuators together.",
-    githubUrl: "https://github.com/jiyanna200/tinkercad-2sensor-and-2actuator-combinations",
-    pmVikas: true,
-  },
-  {
-    name: "1 Sensor + 1 Actuator",
-    tag: "IoT / TinkerCad",
-    year: "2026 · PM-VIKAS",
-    stack: ["Arduino", "TinkerCad"],
-    description:
-      "TinkerCad Arduino circuit pairing a single sensor with a single actuator.",
-    githubUrl: "https://github.com/jiyanna200/tinkercad-arduino-projects",
-    pmVikas: true,
-  },
-  {
-    name: "10 Sensors",
-    tag: "IoT / TinkerCad",
-    year: "2026 · PM-VIKAS",
-    stack: ["Arduino", "TinkerCad"],
-    description:
-      "A collection of 10 individual sensor circuits built and simulated in TinkerCad.",
-    githubUrl: "https://github.com/jiyanna200/TinkerCad-Circuit-Projects",
-    pmVikas: true,
-  },
-  {
-    name: "10 Actuators",
-    tag: "IoT / TinkerCad",
-    year: "2026 · PM-VIKAS",
-    stack: ["Arduino", "TinkerCad"],
-    description:
-      "A collection of 10 individual actuator circuits built and simulated in TinkerCad.",
-    githubUrl: "https://github.com/jiyanna200/TinkerCad-Circuit-Projects",
-    pmVikas: true,
-  },
-
-  {
-    name: "Mini Project",
-    tag: "IoT / TinkerCad",
-    year: "2026 · PM-VIKAS",
-    stack: ["Arduino", "TinkerCad"],
-    description:
-      "A TinkerCad mini project combining sensors and actuators built during the PM-VIKAS internship.",
-    githubUrl: "https://github.com/jiyanna200/tinkercad_miniproject",
-    pmVikas: true,
-  },
+  name: "GoLang-Service",
+  tag: "Backend / DevOps",
+  year: "2026 · PM-VIKAS",
+  stack: ["Go", "Docker"],
+  description:
+    "Collection of backend services built with Go as part of the PM VIKAS IoT program — covering REST APIs, service-to-service communication, and lightweight microservice patterns.",
+  githubUrl: "https://github.com/jiyanna200/golang_docker_project",
+  pmVikas: true,
+},
+{
+  name: "Docker-Services",
+  tag: "DevOps",
+  year: "2026 · PM-VIKAS",
+  stack: ["Docker"],
+  description:
+    "Dockerized service setups and container orchestration experiments as part of the PM VIKAS IoT program — packaging apps, composing multi-service environments, and streamlining local development workflows.",
+  githubUrl: "https://github.com/jiyanna200/golang_docker_project",
+  pmVikas: true,
+},
+{
+  name: "Wokwi",
+  tag: "IoT Simulation",
+  year: "2026 · PM-VIKAS",
+  stack: ["ESP32", "Wokwi"],
+  description:
+    "ESP32-based simulations built in Wokwi under the PM VIKAS IoT program — wiring peripherals, Wi-Fi-capable microcontroller programming, and testing embedded logic in a virtual environment.",
+  githubUrl: "https://github.com/jiyanna200/Wokwi-esp32-led-blink",
+  pmVikas: true,
+},
+{
+  name: "10 Sensors",
+  tag: "IoT / TinkerCad",
+  year: "2026 · PM-VIKAS",
+  stack: ["Arduino", "TinkerCad"],
+  description:
+    "Tinkercad-based Arduino simulations focused on sensor interfacing — exploring temperature, ultrasonic, IR, and LDR modules through virtual prototyping.",
+  githubUrl: "https://github.com/jiyanna200/TinkerCad-Circuit-Projects",
+  pmVikas: true,
+},
+{
+  name: "10 Actuators",
+  tag: "IoT / TinkerCad",
+  year: "2026 · PM-VIKAS",
+  stack: ["Arduino", "TinkerCad"],
+  description:
+    "Tinkercad-based Arduino simulations for actuator control — LEDs, servo motors, DC motors, and relay-driven devices in interactive virtual circuits.",
+  githubUrl: "https://github.com/jiyanna200/TinkerCad-Circuit-Projects",
+  pmVikas: true,
+},
+{
+  name: "1 Sensor + 1 Actuator",
+  tag: "IoT / TinkerCad",
+  year: "2026 · PM-VIKAS",
+  stack: ["Arduino", "TinkerCad"],
+  description:
+    "Single-sensor, single-actuator integration lab built in Tinkercad as part of the PM VIKAS IoT program — wiring a sensor input to a controlled output and observing real-time behavior in simulation.",
+  githubUrl: "https://github.com/jiyanna200/tinkercad-arduino-projects",
+  pmVikas: true,
+},
+{
+  name: "2 Sensors + 2 Actuators",
+  tag: "IoT / TinkerCad",
+  year: "2026 · PM-VIKAS",
+  stack: ["Arduino", "TinkerCad"],
+  description:
+    "Two-sensor, two-actuator integration exercise in Tinkercad under the PM VIKAS IoT program — combining multiple inputs and outputs to build a coordinated embedded response.",
+  githubUrl: "https://github.com/jiyanna200/tinkercad-2sensor-and-2actuator-combinations",
+  pmVikas: true,
+},
+{
+  name: "Mini Project",
+  tag: "IoT / TinkerCad",
+  year: "2026 · PM-VIKAS",
+  stack: ["Arduino", "TinkerCad"],
+  description:
+    "Tinkercad-based mini project integrating PIR, LDR, TMP36, MQ-2, ultrasonic, push button, servo, DC motor, buzzer, and a 16×2 LCD to simulate motion detection, gas leakage monitoring, temperature tracking, and visitor detection in a coordinated smart-home automation system.",
+  githubUrl: "https://github.com/jiyanna200/tinkercad_miniproject",
+  pmVikas: true,
+},
 ];
 
 export const SKILLS = [
